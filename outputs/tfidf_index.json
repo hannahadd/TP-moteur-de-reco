@@ -1,0 +1,778 @@
+{
+  "envie": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "nouveau": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "défi": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "venez": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "apporter": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "expertise": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "technique": {
+    "hhaddaoui_1": 0.015955,
+    "hhaddaoui_2": 0.017231,
+    "hhaddaoui_3": 0.01873,
+    "hhaddaoui_4": 0.015385,
+    "hhaddaoui_6": 0.015955,
+    "hhaddaoui_7": 0.017949,
+    "hhaddaoui_8": 0.016569,
+    "hhaddaoui_9": 0.016569,
+    "hhaddaoui_11": 0.016569,
+    "hhaddaoui_12": 0.015385,
+    "hhaddaoui_13": 0.014855,
+    "hhaddaoui_18": 0.016569,
+    "hhaddaoui_20": 0.015955
+  },
+  "sein": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "dsi": {
+    "hhaddaoui_1": 0.044592,
+    "hhaddaoui_4": 0.042999,
+    "hhaddaoui_8": 0.046307,
+    "hhaddaoui_12": 0.042999,
+    "hhaddaoui_13": 0.041516,
+    "hhaddaoui_18": 0.046307
+  },
+  "quotidien": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "manipulerez": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "nosql": {
+    "hhaddaoui_1": 0.038882,
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_4": 0.037494,
+    "hhaddaoui_5": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_14": 0.038882,
+    "hhaddaoui_16": 0.043743
+  },
+  "regex": {
+    "hhaddaoui_1": 0.059609,
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_15": 0.064378,
+    "hhaddaoui_20": 0.059609
+  },
+  "scala": {
+    "hhaddaoui_1": 0.070264,
+    "hhaddaoui_3": 0.082483,
+    "hhaddaoui_15": 0.075885
+  },
+  "statistiques": {
+    "hhaddaoui_1": 0.059609,
+    "hhaddaoui_4": 0.05748,
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_6": 0.059609
+  },
+  "kubernetes": {
+    "hhaddaoui_1": 0.059609,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_16": 0.06706,
+    "hhaddaoui_19": 0.061901
+  },
+  "extraire": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "valeur": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "corpus": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "textuels": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "massifs": {
+    "hhaddaoui_1": 0.029574,
+    "hhaddaoui_4": 0.028518,
+    "hhaddaoui_5": 0.033271,
+    "hhaddaoui_8": 0.030712,
+    "hhaddaoui_10": 0.033271,
+    "hhaddaoui_13": 0.027535,
+    "hhaddaoui_14": 0.029574,
+    "hhaddaoui_17": 0.034718,
+    "hhaddaoui_18": 0.030712
+  },
+  "première": {
+    "hhaddaoui_1": 0.070264,
+    "hhaddaoui_5": 0.079047,
+    "hhaddaoui_8": 0.072966
+  },
+  "expérience": {
+    "hhaddaoui_1": 0.070264,
+    "hhaddaoui_5": 0.079047,
+    "hhaddaoui_8": 0.072966
+  },
+  "scraping": {
+    "hhaddaoui_1": 0.085281,
+    "hhaddaoui_5": 0.095941
+  },
+  "web": {
+    "hhaddaoui_1": 0.085281,
+    "hhaddaoui_5": 0.095941
+  },
+  "fortement": {
+    "hhaddaoui_1": 0.070264,
+    "hhaddaoui_5": 0.079047,
+    "hhaddaoui_8": 0.072966
+  },
+  "valorisée": {
+    "hhaddaoui_1": 0.070264,
+    "hhaddaoui_5": 0.079047,
+    "hhaddaoui_8": 0.072966
+  },
+  "startup": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "innovante": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "besoin": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "compétences": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "disrupter": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "secteur": {
+    "hhaddaoui_2": 0.055452,
+    "hhaddaoui_3": 0.060274,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762
+  },
+  "participerez": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "refonte": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "système": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "central": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "stack": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "exigée": {
+    "hhaddaoui_2": 0.041993,
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_20": 0.038882
+  },
+  "hadoop": {
+    "hhaddaoui_2": 0.064378,
+    "hhaddaoui_4": 0.05748,
+    "hhaddaoui_19": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "spacy": {
+    "hhaddaoui_2": 0.092103,
+    "hhaddaoui_12": 0.082235
+  },
+  "pandas": {
+    "hhaddaoui_2": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "transformers": {
+    "hhaddaoui_2": 0.092103,
+    "hhaddaoui_10": 0.095941
+  },
+  "connaissance": {
+    "hhaddaoui_2": 0.036652,
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_6": 0.033937,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_9": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "déploiement": {
+    "hhaddaoui_2": 0.064378,
+    "hhaddaoui_10": 0.06706,
+    "hhaddaoui_19": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "cloud": {
+    "hhaddaoui_2": 0.064378,
+    "hhaddaoui_10": 0.06706,
+    "hhaddaoui_19": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "fera": {
+    "hhaddaoui_2": 0.036652,
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_6": 0.033937,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_9": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "différence": {
+    "hhaddaoui_2": 0.036652,
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_6": 0.033937,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_9": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "lors": {
+    "hhaddaoui_2": 0.036652,
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_6": 0.033937,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_9": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "entretiens": {
+    "hhaddaoui_2": 0.036652,
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_6": 0.033937,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_9": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "python": {
+    "hhaddaoui_3": 0.045644,
+    "hhaddaoui_6": 0.038882,
+    "hhaddaoui_7": 0.043743,
+    "hhaddaoui_9": 0.040378,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_13": 0.036201,
+    "hhaddaoui_19": 0.040378
+  },
+  "docker": {
+    "hhaddaoui_3": 0.039839,
+    "hhaddaoui_4": 0.032725,
+    "hhaddaoui_7": 0.038179,
+    "hhaddaoui_10": 0.038179,
+    "hhaddaoui_11": 0.035242,
+    "hhaddaoui_13": 0.031596,
+    "hhaddaoui_14": 0.033937,
+    "hhaddaoui_15": 0.036652
+  },
+  "expressions": {
+    "hhaddaoui_3": 0.082483,
+    "hhaddaoui_12": 0.067754,
+    "hhaddaoui_18": 0.072966
+  },
+  "régulières": {
+    "hhaddaoui_3": 0.082483,
+    "hhaddaoui_12": 0.067754,
+    "hhaddaoui_18": 0.072966
+  },
+  "pytorch": {
+    "hhaddaoui_4": 0.049511,
+    "hhaddaoui_7": 0.057762,
+    "hhaddaoui_9": 0.053319,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_19": 0.053319
+  },
+  "elasticsearch": {
+    "hhaddaoui_4": 0.05748,
+    "hhaddaoui_10": 0.06706,
+    "hhaddaoui_12": 0.05748,
+    "hhaddaoui_20": 0.059609
+  },
+  "également": {
+    "hhaddaoui_4": 0.037494,
+    "hhaddaoui_10": 0.043743,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_12": 0.037494,
+    "hhaddaoui_16": 0.043743,
+    "hhaddaoui_17": 0.045644,
+    "hhaddaoui_20": 0.038882
+  },
+  "amené": {
+    "hhaddaoui_4": 0.037494,
+    "hhaddaoui_10": 0.043743,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_12": 0.037494,
+    "hhaddaoui_16": 0.043743,
+    "hhaddaoui_17": 0.045644,
+    "hhaddaoui_20": 0.038882
+  },
+  "monter": {
+    "hhaddaoui_4": 0.037494,
+    "hhaddaoui_10": 0.043743,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_12": 0.037494,
+    "hhaddaoui_16": 0.043743,
+    "hhaddaoui_17": 0.045644,
+    "hhaddaoui_20": 0.038882
+  },
+  "compétence": {
+    "hhaddaoui_4": 0.037494,
+    "hhaddaoui_10": 0.043743,
+    "hhaddaoui_11": 0.040378,
+    "hhaddaoui_12": 0.037494,
+    "hhaddaoui_16": 0.043743,
+    "hhaddaoui_17": 0.045644,
+    "hhaddaoui_20": 0.038882
+  },
+  "sécurité": {
+    "hhaddaoui_4": 0.05748,
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_15": 0.064378
+  },
+  "informatique": {
+    "hhaddaoui_4": 0.05748,
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_15": 0.064378
+  },
+  "recherchons": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "profil": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "talentueux": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "rejoindre": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "équipe": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "pleine": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "croissance": {
+    "hhaddaoui_5": 0.06706,
+    "hhaddaoui_7": 0.06706,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_20": 0.059609
+  },
+  "gcp": {
+    "hhaddaoui_5": 0.079047,
+    "hhaddaoui_14": 0.070264,
+    "hhaddaoui_16": 0.079047
+  },
+  "mongodb": {
+    "hhaddaoui_5": 0.095941,
+    "hhaddaoui_17": 0.100112
+  },
+  "rejoignez": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "pôle": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "r": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "concevoir": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "architectures": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "logicielles": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "demain": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_9": 0.061901,
+    "hhaddaoui_17": 0.069976,
+    "hhaddaoui_19": 0.061901
+  },
+  "flask": {
+    "hhaddaoui_6": 0.059609,
+    "hhaddaoui_12": 0.05748,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_18": 0.061901
+  },
+  "java": {
+    "hhaddaoui_6": 0.070264,
+    "hhaddaoui_18": 0.072966,
+    "hhaddaoui_20": 0.070264
+  },
+  "numpy": {
+    "hhaddaoui_6": 0.085281,
+    "hhaddaoui_20": 0.085281
+  },
+  "bash": {
+    "hhaddaoui_7": 0.057762,
+    "hhaddaoui_10": 0.057762,
+    "hhaddaoui_15": 0.055452,
+    "hhaddaoui_16": 0.057762,
+    "hhaddaoui_18": 0.053319
+  },
+  "devops": {
+    "hhaddaoui_7": 0.095941,
+    "hhaddaoui_14": 0.085281
+  },
+  "django": {
+    "hhaddaoui_8": 0.061901,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_15": 0.064378
+  },
+  "sql": {
+    "hhaddaoui_8": 0.061901,
+    "hhaddaoui_11": 0.061901,
+    "hhaddaoui_14": 0.059609,
+    "hhaddaoui_17": 0.069976
+  },
+  "scikit": {
+    "hhaddaoui_8": 0.088561,
+    "hhaddaoui_14": 0.085281
+  },
+  "learn": {
+    "hhaddaoui_8": 0.088561,
+    "hhaddaoui_14": 0.085281
+  },
+  "visualisation": {
+    "hhaddaoui_8": 0.088561,
+    "hhaddaoui_16": 0.095941
+  },
+  "données": {
+    "hhaddaoui_8": 0.072966,
+    "hhaddaoui_12": 0.067754,
+    "hhaddaoui_16": 0.079047
+  },
+  "spark": {
+    "hhaddaoui_9": 0.088561,
+    "hhaddaoui_19": 0.088561
+  },
+  "fastapi": {
+    "hhaddaoui_9": 0.072966,
+    "hhaddaoui_12": 0.067754,
+    "hhaddaoui_15": 0.075885
+  },
+  "méthodologies": {
+    "hhaddaoui_9": 0.088561,
+    "hhaddaoui_11": 0.088561
+  },
+  "agiles": {
+    "hhaddaoui_9": 0.088561,
+    "hhaddaoui_11": 0.088561
+  },
+  "machine": {
+    "hhaddaoui_11": 0.088561,
+    "hhaddaoui_20": 0.085281
+  },
+  "learning": {
+    "hhaddaoui_11": 0.088561,
+    "hhaddaoui_20": 0.085281
+  },
+  "mission": {
+    "hhaddaoui_12": 0.10699
+  },
+  "principale": {
+    "hhaddaoui_12": 0.10699
+  },
+  "analyser": {
+    "hhaddaoui_12": 0.10699
+  },
+  "développer": {
+    "hhaddaoui_12": 0.10699
+  },
+  "solutions": {
+    "hhaddaoui_12": 0.10699
+  },
+  "basées": {
+    "hhaddaoui_12": 0.10699
+  },
+  "azure": {
+    "hhaddaoui_12": 0.05748,
+    "hhaddaoui_13": 0.055498,
+    "hhaddaoui_16": 0.06706,
+    "hhaddaoui_17": 0.069976
+  },
+  "git": {
+    "hhaddaoui_12": 0.10699
+  },
+  "leader": {
+    "hhaddaoui_14": 0.110953
+  },
+  "marché": {
+    "hhaddaoui_14": 0.110953
+  },
+  "recrutons": {
+    "hhaddaoui_14": 0.110953
+  },
+  "expert": {
+    "hhaddaoui_14": 0.110953
+  },
+  "piloter": {
+    "hhaddaoui_14": 0.110953
+  },
+  "nouveaux": {
+    "hhaddaoui_14": 0.110953
+  },
+  "projets": {
+    "hhaddaoui_14": 0.110953
+  },
+  "ambitieux": {
+    "hhaddaoui_14": 0.110953
+  },
+  "charge": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "intégration": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "continue": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "conception": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "pipelines": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "impliquant": {
+    "hhaddaoui_15": 0.092103,
+    "hhaddaoui_16": 0.095941
+  },
+  "analyse": {
+    "hhaddaoui_17": 0.130249
+  },
+  "réseau": {
+    "hhaddaoui_17": 0.130249
+  },
+  "nlp": {
+    "hhaddaoui_18": 0.11522
+  },
+  "notions": {
+    "hhaddaoui_18": 0.088561,
+    "hhaddaoui_19": 0.088561
+  },
+  "plus": {
+    "hhaddaoui_18": 0.088561,
+    "hhaddaoui_19": 0.088561
+  },
+  "indéniable": {
+    "hhaddaoui_18": 0.088561,
+    "hhaddaoui_19": 0.088561
+  },
+  "poste": {
+    "hhaddaoui_18": 0.088561,
+    "hhaddaoui_19": 0.177122
+  },
+  "requiert": {
+    "hhaddaoui_19": 0.11522
+  },
+  "maîtrise": {
+    "hhaddaoui_19": 0.11522
+  },
+  "absolue": {
+    "hhaddaoui_19": 0.11522
+  },
+  "afin": {
+    "hhaddaoui_19": 0.11522
+  },
+  "garantir": {
+    "hhaddaoui_19": 0.11522
+  },
+  "scalabilité": {
+    "hhaddaoui_19": 0.11522
+  },
+  "services": {
+    "hhaddaoui_19": 0.11522
+  }
+}

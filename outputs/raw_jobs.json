@@ -1,0 +1,122 @@
+[
+  {
+    "id_offre": "hhaddaoui_1",
+    "titre": "Data Analyst",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez nosql, regex, scala, statistiques, kubernetes pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 67700 euros"
+  },
+  {
+    "id_offre": "hhaddaoui_2",
+    "titre": "Ingénieur Machine Learning",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : hadoop, spacy, pandas, nosql, transformers. La connaissance de le déploiement cloud fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 68 K euros"
+  },
+  {
+    "id_offre": "hhaddaoui_3",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous participerez à la refonte de notre système central. Stack technique exigée : scala, python, docker. La connaissance de les expressions régulières fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Rémunération : 61700 EUR"
+  },
+  {
+    "id_offre": "hhaddaoui_4",
+    "titre": "Architecte Cloud",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez nosql, docker, pytorch, statistiques, hadoop, elasticsearch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur la sécurité informatique.",
+    "salaire_brut": "Rémunération : 58300€"
+  },
+  {
+    "id_offre": "hhaddaoui_5",
+    "titre": "Ingénieur Data & IA",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Au quotidien, vous manipulerez gcp, mongodb, nosql, statistiques pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec le scraping web sera fortement valorisée.",
+    "salaire_brut": "Rémunération : Package : 35500 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_6",
+    "titre": "Développeur Python",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : regex, flask, java, numpy, statistiques, python. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 68700 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_7",
+    "titre": "Consultant BI",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : python, pytorch, bash, docker. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 58k€"
+  },
+  {
+    "id_offre": "hhaddaoui_8",
+    "titre": "Data Scientist",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez django, sql, scikit-learn pour extraire de la valeur de nos corpus textuels massifs. Une première expérience avec la visualisation de données sera fortement valorisée.",
+    "salaire_brut": "Rémunération : 34100 euros"
+  },
+  {
+    "id_offre": "hhaddaoui_9",
+    "titre": "Tech Lead Data",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Vous participerez à la refonte de notre système central. Stack technique exigée : spark, python, pytorch, nosql, fastapi. La connaissance de les méthodologies agiles fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 68k€"
+  },
+  {
+    "id_offre": "hhaddaoui_10",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Au quotidien, vous manipulerez bash, elasticsearch, docker, transformers, pytorch pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : 60 K euros"
+  },
+  {
+    "id_offre": "hhaddaoui_11",
+    "titre": "Ingénieur Big Data",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : python, machine learning, sql, docker, django. Vous serez également amené à monter en compétence sur les méthodologies agiles.",
+    "salaire_brut": "Rémunération : Package : 48600 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_12",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Votre mission principale sera d'analyser nos données et de développer des solutions basées sur fastapi, elasticsearch, flask, azure, spacy, git. Vous serez également amené à monter en compétence sur les expressions régulières.",
+    "salaire_brut": "Rémunération : 65100 euros"
+  },
+  {
+    "id_offre": "hhaddaoui_13",
+    "titre": "Tech Lead Data",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez azure, docker, flask, kubernetes, python, django pour extraire de la valeur de nos corpus textuels massifs. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 51700 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_14",
+    "titre": "Data Scientist",
+    "description": "Leader sur notre marché, nous recrutons un expert pour piloter nos nouveaux projets ambitieux. Au quotidien, vous manipulerez docker, sql, gcp, scikit-learn, nosql pour extraire de la valeur de nos corpus textuels massifs. La connaissance de le DevOps fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : 38700€"
+  },
+  {
+    "id_offre": "hhaddaoui_15",
+    "titre": "Consultant BI",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant django, regex, fastapi, scala, bash, docker. La connaissance de la sécurité informatique fera la différence lors des entretiens.",
+    "salaire_brut": "Rémunération : Package : 42600 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_16",
+    "titre": "Architecte Cloud",
+    "description": "Startup innovante, nous avons besoin de vos compétences pour disrupter notre secteur. Vous serez en charge de l'intégration continue et de la conception des pipelines impliquant pandas, azure, kubernetes, nosql, bash, gcp. Vous serez également amené à monter en compétence sur la visualisation de données.",
+    "salaire_brut": "Rémunération : 61 K euros"
+  },
+  {
+    "id_offre": "hhaddaoui_17",
+    "titre": "Développeur Backend",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Au quotidien, vous manipulerez mongodb, azure, sql pour extraire de la valeur de nos corpus textuels massifs. Vous serez également amené à monter en compétence sur l'analyse de réseau.",
+    "salaire_brut": "Rémunération : Rémunération : 37400 EUR"
+  },
+  {
+    "id_offre": "hhaddaoui_18",
+    "titre": "Développeur Python",
+    "description": "Envie d'un nouveau défi ? Venez apporter votre expertise technique au sein de notre DSI. Au quotidien, vous manipulerez java, bash, flask, nlp pour extraire de la valeur de nos corpus textuels massifs. Des notions en les expressions régulières sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : 44200 euros"
+  },
+  {
+    "id_offre": "hhaddaoui_19",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Rejoignez notre pôle R&D pour concevoir les architectures logicielles de demain. Le poste requiert une maîtrise absolue de kubernetes, spark, python, pytorch, hadoop afin de garantir la scalabilité de nos services. Des notions en le déploiement cloud sont un plus indéniable pour ce poste.",
+    "salaire_brut": "Rémunération : Package : 39800 €/an"
+  },
+  {
+    "id_offre": "hhaddaoui_20",
+    "titre": "Spécialiste Traitement du Langage",
+    "description": "Nous recherchons un profil talentueux pour rejoindre notre équipe en pleine croissance. Vous participerez à la refonte de notre système central. Stack technique exigée : numpy, machine learning, regex, elasticsearch, java, hadoop. Vous serez également amené à monter en compétence sur le déploiement cloud.",
+    "salaire_brut": "Rémunération : 42100 euros"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "Profil_A": [
+    {
+      "id_offre": "hhaddaoui_9",
+      "score": 0.2263
+    },
+    {
+      "id_offre": "hhaddaoui_3",
+      "score": 0.2032
+    },
+    {
+      "id_offre": "hhaddaoui_19",
+      "score": 0.1974
+    }
+  ],
+  "Profil_B": [
+    {
+      "id_offre": "hhaddaoui_10",
+      "score": 0.2622
+    },
+    {
+      "id_offre": "hhaddaoui_18",
+      "score": 0.2561
+    },
+    {
+      "id_offre": "hhaddaoui_2",
+      "score": 0.1728
+    }
+  ],
+  "Profil_C": [
+    {
+      "id_offre": "hhaddaoui_12",
+      "score": 0.2277
+    },
+    {
+      "id_offre": "hhaddaoui_13",
+      "score": 0.157
+    },
+    {
+      "id_offre": "hhaddaoui_15",
+      "score": 0.1434
+    }
+  ]
+}
